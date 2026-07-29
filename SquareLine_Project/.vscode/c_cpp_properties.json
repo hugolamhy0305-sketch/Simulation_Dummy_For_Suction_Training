@@ -1,0 +1,29 @@
+{
+  "configurations": [
+    {
+      "name": "SquareLine_Project (Arduino/ESP32)",
+      "includePath": [
+        "${workspaceFolder}",
+        "${workspaceFolder}/libraries",
+        "${workspaceFolder}/libraries/ui/src",
+        "${workspaceFolder}/libraries/lvgl",
+        "${workspaceFolder}/libraries/TFT_eSPI",
+        "${workspaceFolder}/libraries/Adafruit_BusIO",
+        "${workspaceFolder}/libraries/Adafruit_ADS7830",
+        "${workspaceFolder}/libraries/Adafruit_BMP5xx_Library",
+        "${workspaceFolder}/libraries/Adafruit_BMP5xx_Library/src",
+        "${workspaceFolder}/libraries/Adafruit_Unified_Sensor",
+        "${workspaceFolder}/libraries/HX711_Arduino_Library/src",
+        "${workspaceFolder}/ui"
+      ],
+      "defines": [
+        "ARDUINO=10819",
+        "LV_CONF_INCLUDE_SIMPLE"
+      ],
+      "cStandard": "gnu11",
+      "cppStandard": "gnu++17",
+      "intelliSenseMode": "windows-gcc-x64"
+    }
+  ],
+  "version": 4
+}
